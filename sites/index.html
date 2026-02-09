@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Словник</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <h1>Словник</h1>
+    <div class="container">
+        <select id="themeSelect" onchange="loadWords()"></select>
+        <button onclick="addTheme()">Створити тему</button>
+        <button onclick="deleteTheme()">Видалити тему</button>
+        <table id="dictionaryTable">
+            <tr>
+                <th>№</th>
+                <th>Слово</th>
+                <th>Транскрипція</th>
+                <th>Переклад</th>
+                <th>Дія</th>
+            </tr>
+        </table>
+        <h2>Додати нове слово</h2>
+        <form id="addWordForm">
+            <input type="text" id="word" placeholder="Слово" required>
+            <input type="text" id="transcription" placeholder="Транскрипція" required>
+            <input type="text" id="translation" placeholder="Переклад" required>
+            <button type="button" onclick="addWord()">Додати</button>
+        </form>
+    </div>
+</body>
+</html>

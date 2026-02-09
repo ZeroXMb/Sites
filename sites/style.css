@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2e003e, #4b0082, #3a006f);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Встановлюємо вирівнювання по верху */
+    height: 100vh;
+    color: #f0f0f0;
+    padding: 20px 20px 0 20px; /* відступи по боках і знизу */
+    overflow-y: auto; /* дозволяє прокручувати сторінку */
+  }
+  
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  .container {
+    background: #1a0033;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 960px; /* розширює контейнер */
+    margin: 0 auto;
+    overflow-y: auto; /* додає прокрутку, якщо вміст більше ніж доступна висота */
+  }
+  
+  h1, h2 {
+    color: #d1b2ff;
+    text-align: center;
+  }
+  
+  button {
+    background-color: #7a00cc;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #9b30ff;
+  }
+  
+  select {
+    padding: 10px;
+    background-color: #2a004f;
+    color: #f0f0f0;
+    border: 1px solid #5f00a9;
+    border-radius: 8px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #5f00a9;
+    border-radius: 8px;
+    background-color: #2a004f;
+    color: #f0f0f0;
+    font-size: 14px;
+  }
+  
+  input::placeholder {
+    color: #bda6d8;
+  }
+  
+  table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    border: 1px solid #5f00a9;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #2a004f;
+  }
+  
+  td button {
+    background-color: #7a00cc;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+  }
+  
+  td button:hover {
+    background-color: #9b30ff;
+  }
+  

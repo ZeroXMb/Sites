@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>ТОП танків за націями — WoT Tankopedia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>ТОП танків за націями</h1>
+    <p class="tagline">Найкращі представники кожної нації в грі</p>
+
+    <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="{% if page == 'index' %}active{% endif %}">🏠 Головна</a></li>
+      <li><a href="catalog.html" class="{% if page == 'catalog' %}active{% endif %}">🌍 Каталог націй</a></li>
+      <li><a href="types.html" class="{% if page == 'types' %}active{% endif %}">🔰 Типи техніки</a></li>
+      <li><a href="top10.html" class="{% if page == 'top10' %}active{% endif %}">🔥 ТОП прокачуваних</a></li>
+      <li><a href="top_premium.html" class="{% if page == 'top_premium' %}active{% endif %}">💰 ТОП преміум</a></li>
+      <li><a href="top_ranked.html" class="{% if page == 'top_ranked' %}active{% endif %}">🏆 ТОП рангові</a></li>
+      <li><a href="top_by_nation.html" class="{% if page == 'top_by_nation' %}active{% endif %}">📌 ТОП за націями</a></li>
+      <li><a href="top_table.html" class="{% if page == 'top_table' %}active{% endif %}">📊 Таблиця</a></li>
+      <li><a href="top_farm.html" class="{% if page == 'top_farm' %}active{% endif %}">💸 ТОП фарм</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <main class="content-wrapper">
+    <section>
+      <h2>🌍 Найкращі танки за кожною нацією</h2>
+      <ul class="premium-list">
+        <li><strong>СРСР:</strong> Obj. 277 (ТТ), Obj. 140 (СТ), SU-130PM (ПТ)</li>
+        <li><strong>Німеччина:</strong> E 100 (ТТ), Leopard 1 (СТ), Skorpion G (ПТ)</li>
+        <li><strong>США:</strong> T110E5 (ТТ), M48A5 Patton (СТ), T95 (ПТ)</li>
+        <li><strong>Британія:</strong> Super Conqueror (ТТ), Centurion AX (СТ), FV4005 (ПТ-САУ)</li>
+        <li><strong>Франція:</strong> AMX M4 54 (ТТ), AMX 30 B (СТ), AMX 50 Foch B (ПТ)</li>
+        <li><strong>Китай:</strong> WZ-111 5A (ТТ), 121 (СТ), WZ-120-1 FT (ПТ)</li>
+        <li><strong>Італія:</strong> Rinoceronte (ТТ), Progetto 65 (СТ)</li>
+        <li><strong>Чехія:</strong> Vz. 55 (ТТ), TVP T 50/51 (СТ)</li>
+        <li><strong>Польща:</strong> 60TP Lewandowskiego (ТТ)</li>
+        <li><strong>Японія:</strong> Type 5 Heavy (ТТ), STA-1 (СТ)</li>
+        <li><strong>Швеція:</strong> Kranvagn (ТТ), UDES 15/16 (СТ), Strv 103B (ПТ)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 WoT Tankopedia. Список заснований на балансі, статистиці та гнучкості в бою.</p>
+  </footer>
+</body>
+</html>

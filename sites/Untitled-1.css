@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2e003e, #4b0082, #3a006f);
+    background-size: 400% 400%;
+    animation: gradientShift 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #f0f0f0;
+  }
+  
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  .container {
+    background: #1a0033;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 320px;
+  }
+  
+  .login-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #d1b2ff;
+  }
+  
+  .input-box {
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .input-box input {
+    width: 100%;
+    padding: 12px 40px 12px 12px;
+    border: 1px solid #5f00a9;
+    border-radius: 8px;
+    background-color: #2a004f;
+    color: #f0f0f0;
+    font-size: 14px;
+  }
+  
+  .input-box input::placeholder {
+    color: #bda6d8;
+  }
+  
+  .input-box i {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+  }
+  
+  .remember-forgot-box {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .forgot-password {
+    text-decoration: none;
+    color: #9b30ff;
+  }
+  
+  .forgot-password:hover {
+    text-decoration: underline;
+  }
+  
+  .login-batton {
+    width: 100%;
+    padding: 12px;
+    background-color: #7a00cc;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .login-batton:hover {
+    background-color: #9b30ff;
+  }
+  
+  .dont-have-an-account {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  

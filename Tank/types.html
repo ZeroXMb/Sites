@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Типи техніки — WoT Tankopedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Типи техніки у World of Tanks</h1>
+  </header>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="{% if page == 'index' %}active{% endif %}">🏠 Головна</a></li>
+      <li><a href="catalog.html" class="{% if page == 'catalog' %}active{% endif %}">🌍 Каталог націй</a></li>
+      <li><a href="types.html" class="{% if page == 'types' %}active{% endif %}">🔰 Типи техніки</a></li>
+      <li><a href="top10.html" class="{% if page == 'top10' %}active{% endif %}">🔥 ТОП прокачуваних</a></li>
+      <li><a href="top_premium.html" class="{% if page == 'top_premium' %}active{% endif %}">💰 ТОП преміум</a></li>
+      <li><a href="top_ranked.html" class="{% if page == 'top_ranked' %}active{% endif %}">🏆 ТОП рангові</a></li>
+      <li><a href="top_by_nation.html" class="{% if page == 'top_by_nation' %}active{% endif %}">📌 ТОП за націями</a></li>
+      <li><a href="top_table.html" class="{% if page == 'top_table' %}active{% endif %}">📊 Таблиця</a></li>
+      <li><a href="top_farm.html" class="{% if page == 'top_farm' %}active{% endif %}">💸 ТОП фарм</a></li>
+    </ul>
+  </nav>
+
+  <main class="tank-page">
+    <section>
+      <h2>Основні класи бойової техніки</h2>
+
+      <h3>ТТ — Тяжкі танки</h3>
+      <p>
+        Потужна броня, високий запас міцності та сильна гармата. Головна роль — стримування напрямків, прорив оборони. Повільні, але живучі.
+      </p>
+
+      <h3>СТ — Середні танки</h3>
+      <p>
+        Баланс між швидкістю, бронею та вогневою міццю. Універсальні танки — можуть підтримати союзників, обійти противника або флангувати.
+      </p>
+
+      <h3>ЛТ — Легкі танки</h3>
+      <p>
+        Висока мобільність, слабка броня. Основна роль — розвідка (виявлення супротивника) та маневрений бій. Переважно мають автопушки або слабші гармати.
+      </p>
+
+      <h3>ПТ-САУ — Протитанкові САУ</h3>
+      <p>
+        Снайпери на полі бою. Великі гармати з високим пробиттям, але майже без броні. Грають із засідок, з великої дистанції.
+      </p>
+       <h3>САУ — Артилерія</h3>
+    <p>
+      САУ (самохідні артилерійські установки) — це техніка далекого вогню. Стріляє "по параболі" на велику відстань, не бачачи противника напряму. Має дуже слабку броню і низьку швидкість, зате завдає значної шкоди одразу кільком цілям або великій площі. У грі має специфічний ігровий стиль — "вид згори".
+    </p>
+    </section>
+
+    <section>
+        <h2>Наявність типів техніки за націями</h2>
+    <table>
+      <tr>
+        <th>Нація</th>
+        <th>ТТ</th>
+        <th>СТ</th>
+        <th>ЛТ</th>
+        <th>ПТ-САУ</th>
+        <th>САУ</th>
+      </tr>
+      <tr>
+        <td>🇷🇺 СРСР</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td>
+      </tr>
+      <tr>
+        <td>🇩🇪 Німеччина</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td>
+      </tr>
+      <tr>
+        <td>🇺🇸 США</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td>
+      </tr>
+      <tr>
+        <td>🇬🇧 Британія</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td>
+      </tr>
+      <tr>
+        <td>🇫🇷 Франція</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td>
+      </tr>
+      <tr>
+        <td>🇨🇳 Китай</td>
+        <td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td>
+      </tr>
+      <tr>
+        <td>🇯🇵 Японія</td>
+        <td>✅</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td>
+      </tr>
+      <tr>
+        <td>🇨🇿 Чехія</td>
+        <td>❌</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td>
+      </tr>
+      <tr>
+        <td>🇮🇹 Італія</td>
+        <td>✅</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td>
+      </tr>
+      <tr>
+        <td>🇵🇱 Польща</td>
+        <td>✅</td><td>✅</td><td>❌</td><td>❌</td><td>❌</td>
+      </tr>
+    </table>
+
+    <p style="margin-top:10px; font-size:0.9em;">
+      ❌ — гілка техніки відсутня або не реалізована в грі на момент створення сайту.
+    </p>
+  </section>
+</main>

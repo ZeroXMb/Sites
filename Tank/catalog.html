@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог націй — WoT Tankopedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+  <h1><a href="index.html">WoT Tankopedia</a></h1>
+  <p class="tagline">Аналітика танків з World of Tanks</p>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="{% if page == 'index' %}active{% endif %}">🏠 Головна</a></li>
+      <li><a href="catalog.html" class="{% if page == 'catalog' %}active{% endif %}">🌍 Каталог націй</a></li>
+      <li><a href="types.html" class="{% if page == 'types' %}active{% endif %}">🔰 Типи техніки</a></li>
+      <li><a href="top10.html" class="{% if page == 'top10' %}active{% endif %}">🔥 ТОП прокачуваних</a></li>
+      <li><a href="top_premium.html" class="{% if page == 'top_premium' %}active{% endif %}">💰 ТОП преміум</a></li>
+      <li><a href="top_ranked.html" class="{% if page == 'top_ranked' %}active{% endif %}">🏆 ТОП рангові</a></li>
+      <li><a href="top_by_nation.html" class="{% if page == 'top_by_nation' %}active{% endif %}">📌 ТОП за націями</a></li>
+      <li><a href="top_table.html" class="{% if page == 'top_table' %}active{% endif %}">📊 Таблиця</a></li>
+      <li><a href="top_farm.html" class="{% if page == 'top_farm' %}active{% endif %}">💸 ТОП фарм</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main class="catalog-page">
+    <div class="center-text">
+      <button class="select-button">Оберіть країну, яку ви хочете переглянути</button>
+    </div>
+
+    <div class="flag-row">
+      <a href="germany.html" title="Німеччина"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/250px-Flag_of_Germany.svg.png" alt="Німеччина"></a>
+      <a href="ussr.html" title="СРСР"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/250px-Flag_of_the_Soviet_Union.svg.png" alt="СРСР"></a>
+      <a href="usa.html" title="США"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_the_U.S..svg/250px-Flag_of_the_U.S..svg.png" alt="США"></a>
+      <a href="uk.html" title="Британія"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/250px-Flag_of_the_United_Kingdom_%283-5%29.svg.png" alt="Британія"></a>
+      <a href="china.html" title="Китай"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/250px-Flag_of_the_People%27s_Republic_of_China.svg.png" alt="Китай"></a>
+      <a href="japan.html" title="Японія"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/250px-Flag_of_Japan.svg.png" alt="Японія"></a>
+      <a href="czech.html" title="Чехія"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/250px-Flag_of_the_Czech_Republic.svg.png" alt="Чехія"></a>
+      <a href="italy.html" title="Італія"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/250px-Flag_of_Italy.svg.png" alt="Італія"></a>
+      <a href="poland.html" title="Польща"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/250px-Flag_of_Poland.svg.png" alt="Польща"></a>
+      <a href="france.html" title="Франція"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/250px-Flag_of_France.svg.png" alt="Франція"></a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 WoT Tankopedia. Всі права захищено.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WoT Tankopedia — аналітика танків World of Tanks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+  <h1><a href="index.html">WoT Tankopedia</a></h1>
+  <p class="tagline">Аналітика танків з World of Tanks</p>
+
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html" class="{% if page == 'index' %}active{% endif %}">🏠 Головна</a></li>
+      <li><a href="catalog.html" class="{% if page == 'catalog' %}active{% endif %}">🌍 Каталог націй</a></li>
+      <li><a href="types.html" class="{% if page == 'types' %}active{% endif %}">🔰 Типи техніки</a></li>
+      <li><a href="top10.html" class="{% if page == 'top10' %}active{% endif %}">🔥 ТОП прокачуваних</a></li>
+      <li><a href="top_premium.html" class="{% if page == 'top_premium' %}active{% endif %}">💰 ТОП преміум</a></li>
+      <li><a href="top_ranked.html" class="{% if page == 'top_ranked' %}active{% endif %}">🏆 ТОП рангові</a></li>
+      <li><a href="top_by_nation.html" class="{% if page == 'top_by_nation' %}active{% endif %}">📌 ТОП за націями</a></li>
+      <li><a href="top_table.html" class="{% if page == 'top_table' %}active{% endif %}">📊 Таблиця</a></li>
+      <li><a href="top_farm.html" class="{% if page == 'top_farm' %}active{% endif %}">💸 ТОП фарм</a></li>
+    </ul>
+  </nav>
+</header>
+  <main class="content-wrapper">
+    <section class="intro">
+      <h2>Про цей сайт</h2>
+      <p>
+        WoT Tankopedia — це інструмент для гравців, які прагнуть глибше розуміти бойову техніку World of Tanks.
+        Тут зібрані докладні дані про танки різних націй, їх історію, особливості та характеристики в грі.
+        Ми не просто надаємо цифри, а допомагаємо аналізувати і обирати найкращу техніку для вашого стилю гри.
+      </p>
+    </section>
+
+    <section class="structure">
+      <h2>Структура сайту</h2>
+      <ul>
+        <li><strong>🏠 Головна:</strong> вступ, цілі і опис проєкту.</li>
+        <li><strong>🌍 Каталог націй:</strong> перелік країн із описом ключових танків і їх історією.</li>
+        <li><strong>🛡 Типи техніки:</strong> докладний розбір класів танків (ТТ, СТ, ЛТ, ПТ-САУ), націй, які їх мають, та їх відмінностей.</li>
+      </ul>
+    </section>
+
+    <section class="why">
+      <h2>Чому це важливо?</h2>
+      <p>Розуміння техніки дає гравцеві перевагу в бою, допомагаючи:</p>
+      <ul>
+        <li>🎯 Обирати оптимальні танки для прокачування.</li>
+        <li>🛠 Покращувати навички гри на конкретних класах.</li>
+        <li>📈 Аналізувати ефективність та тактику в бою.</li>
+        <li>🔍 Краще розуміти сильні і слабкі сторони противника.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 WoT Tankopedia — проект для фанатів World of Tanks.</p>
+  </footer>
+</body>
+</html>

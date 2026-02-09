@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інформаційна сторінка</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0 150px;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .button-container {
+            margin: 20px 0;
+        }
+        .auth-buttons {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+        .auth-buttons a {
+            text-decoration: none;
+            color: white;
+            background-color: #28a745;
+            padding: 10px 15px;
+            margin-right: 150px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .auth-buttons a:hover {
+            background-color: #218838;
+        }
+        .button-container button {
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .button-container button:hover {
+            background-color: #0056b3;
+        }
+        main {
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ласкаво просимо на інформаційну сторінку</h1>
+        <div class="button-container">
+            <button onclick="window.open('page1.html', '_blank')">Сторінка 1</button>
+            <button onclick="window.open('page2.html', '_blank')">Сторінка 2</button>
+            <button onclick="window.open('page3.html', '_blank')">Сторінка 3</button>
+            <button onclick="window.open('page4.html', '_blank')">Сторінка 4</button>
+        </div>
+    </header>
+    <main>
+        <p>Це інформаційна сторінка, яка містить корисну інформацію для користувачів. Натисніть на одну з кнопок зверху, щоб перейти на інші сторінки.</p>
+        <div class="auth-buttons">
+            <a href="login.html" target="_blank">Увійти</a>
+            <a href="register.html" target="_blank">Реєстрація</a>
+        </div>
+    </main>
+</body>
+</html>

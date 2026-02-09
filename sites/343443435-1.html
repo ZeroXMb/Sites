@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Словник</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #2e003e, #4b0082, #3a006f);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #f0f0f0;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .container {
+            background: #1a0033;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 800px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #d1b2ff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #5f00a9;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2a004f;
+        }
+
+        td button {
+            background-color: #7a00cc;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            padding: 6px 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        td button:hover {
+            background-color: #9b30ff;
+        }
+
+        .form-container {
+            margin-top: 30px;
+        }
+
+        .form-container input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #5f00a9;
+            border-radius: 8px;
+            background-color: #2a004f;
+            color: #f0f0f0;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .form-container input::placeholder {
+            color: #bda6d8;
+        }
+
+        .form-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: #7a00cc;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form-container button:hover {
+            background-color: #9b30ff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Словник</h1>
+        <table id="dictionaryTable">
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Слово</th>
+                    <th>Транскрипція</th>
+                    <th>Переклад</th>
+                    <th>Дія</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Example rows will be dynamically added by the script -->
+            </tbody>
+        </table>
+
+        <div class="form-container">
+            <h2>Додати нове слово</h2>
+            <form id="addWordForm">
+                <input type="text" id="word" name="word" placeholder="Слово" required>
+                <input type="text" id="transcription" name="transcription" placeholder="Транскрипція" required>
+                <input type="text" id="translation" name="translation" placeholder="Переклад" required>
+                <button type="button" onclick="addWord()">Додати</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            loadWords();
+        });
+
+        function loadWords() {
+            var words = JSON.parse(localStorage.getItem('words')) || [];
+            var table = document.getElementById('dictionaryTable').getElementsByTagName('tbody')[0];
+            words.forEach((word, index) => {
+                var newRow = table.insertRow();
+                newRow.insertCell(0).innerHTML = index + 1;
+                newRow.insertCell(1).innerHTML = word.word;
+                newRow.insertCell(2).innerHTML = word.transcription;
+                newRow.insertCell(3).innerHTML = word.translation;
+                newRow.insertCell(4).innerHTML = `<button onclick="deleteWord(${index})">Видалити</button>`;
+            });
+        }
+
+        function addWord() {
+            var word = document.getElementById('word').value;
+            var transcription = document.getElementById('transcription').value;
+            var translation = document.getElementById('translation').value;
+
+            var words = JSON.parse(localStorage.getItem('words')) || [];
+            words.push({ word, transcription, translation });
+            localStorage.setItem('words', JSON.stringify(words));
+
+            var table = document.getElementById('dictionaryTable').getElementsByTagName('tbody')[0];
+            var newRow = table.insertRow();
+            newRow.insertCell(0).innerHTML = words.length;
+            newRow.insertCell(1).innerHTML = word;
+            newRow.insertCell(2).innerHTML = transcription;
+            newRow.insertCell(3).innerHTML = translation;
+            newRow.insertCell(4).innerHTML = `<button onclick="deleteWord(${words.length - 1})">Видалити</button>`;
+
+            document.getElementById('addWordForm').reset();
+        }
+
+        function deleteWord(index) {
+            var words = JSON.parse(localStorage.getItem('words')) || [];
+            words.splice(index, 1);
+            localStorage.setItem('words', JSON.stringify(words));
+            location.reload();
+        }
+    </script>
+</body>
+</html>

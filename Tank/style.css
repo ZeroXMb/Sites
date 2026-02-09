@@ -1,0 +1,335 @@
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px;
+  background-color: #ddd;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+.catalog-page {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.select-button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  cursor: default;
+}
+
+.flag-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.flag-row img {
+  width: 60px;
+  height: 40px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.flag-row img:hover {
+  transform: scale(1.1);
+  border-color: #000;
+}
+.tank-page {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.tank-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.tank-info img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.tank-description {
+  flex: 1;
+  min-width: 250px;
+}
+
+.tank-stats table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tank-stats th, .tank-stats td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.tank-stats th {
+  background-color: #444;
+  color: white;
+}
+
+/* Загальні стилі */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Контейнер контенту */
+.content-wrapper {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Заголовки */
+h1, h2 {
+  color: #222;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  border-bottom: 3px solid #e07b39;
+  padding-bottom: 5px;
+  margin-top: 40px;
+}
+
+/* Теглайн під заголовком */
+.tagline {
+  font-size: 1.1rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+/* Абзаци */
+p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+/* Списки */
+ul {
+  list-style: inside disc;
+  margin-left: 0;
+  padding-left: 0;
+  color: #444;
+}
+
+ul li {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+/* Виноски жирним у списках */
+ul li strong {
+  color: #e07b39;
+}
+
+/* Хедер та футер */
+.site-header,
+.site-footer {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Адаптивність */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .content-wrapper {
+    padding: 0 15px;
+  }
+}
+.main-nav {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 30px;
+}
+
+.main-nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.main-nav ul li a:hover,
+.main-nav ul li a:focus {
+  background-color: #e07b39;
+  color: #222;
+  outline: none;
+}
+/* Додаткові стилі до преміум сторінки */
+.premium-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.premium-list li {
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-left: 5px solid #e07b39;
+  padding: 10px 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.shop-button {
+  display: inline-block;
+  background-color: #e07b39;
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+.shop-button:hover {
+  background-color: #cc682c;
+}
+
+.site-header {
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-header h1 a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.main-nav {
+  margin-top: 15px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #ddd;
+  background-color: #333;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  background-color: #e07b39;
+  color: #fff;
+}
+
+.main-nav a.active {
+  background-color: #e07b39;
+  color: #fff;
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+/* Для мобільних */
+@media (max-width: 768px) {
+  .main-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .main-nav a {
+    width: 90%;
+    text-align: center;
+  }
+}
+.back-link {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.back-link a {
+  display: inline-block;
+  background-color: #444;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.back-link a:hover {
+  background-color: #e07b39;
+}
+
